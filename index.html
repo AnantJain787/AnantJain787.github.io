@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anant Jain — B.Tech CSE (AI & ML) student and aspiring developer." />
+  <title>Anant Jain | Portfolio</title>
+  <style>
+    :root{--bg:#080d18;--panel:#101a2b;--panel2:#0d1524;--text:#eef4ff;--muted:#a9b7cc;--blue:#54a6ff;--cyan:#6de0ee;--line:#23334b}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#142b4c 0,transparent 34%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#080d18df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:800;letter-spacing:.5px;font-size:1.15rem}.logo span{color:var(--blue)}
+    .navlinks{display:flex;gap:24px;color:var(--muted);font-size:.93rem}.navlinks a:hover{color:var(--cyan)}
+    .hero{min-height:610px;display:grid;grid-template-columns:1.35fr .8fr;align-items:center;gap:50px;padding:80px 0}
+    .eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.8rem,6vw,5rem);line-height:1.08;margin:16px 0}
+    h1 span{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:1.12rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+    .btn{padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--blue);display:inline-block}
+    .primary{background:linear-gradient(100deg,#2879db,#38b9d0);border:0;color:#06101c}.secondary{color:var(--text)}
+    .profile{border:1px solid #2a4568;background:linear-gradient(145deg,#152743,#0c1422);border-radius:24px;padding:30px;box-shadow:0 25px 80px #0006}
+    .avatar{width:105px;height:105px;border-radius:25px;background:linear-gradient(135deg,#2879db,#53d0dc);display:grid;place-items:center;color:#07111e;font-size:2.3rem;font-weight:900;margin-bottom:22px}
+    .profile h2{font-size:1.35rem}.profile p{color:var(--muted);margin-top:8px}
+    .mini{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:13px;margin-top:14px;color:var(--muted);font-size:.9rem}
+    section{padding:76px 0}.section-tag{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    h2.section-title{font-size:2.1rem;margin:8px 0 26px}
+    .about{max-width:800px;color:var(--muted);font-size:1.04rem}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:17px;padding:23px}
+    .card h3{font-size:1.08rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.94rem}
+    .chips{display:flex;flex-wrap:wrap;gap:10px}.chip{padding:8px 13px;border:1px solid #294362;background:#101e32;border-radius:999px;color:#cfe4ff;font-size:.9rem}
+    .project{display:flex;flex-direction:column;min-height:220px}.project p{flex:1}.project .label{color:var(--cyan);font-size:.76rem;text-transform:uppercase;letter-spacing:1px;font-weight:800;margin-bottom:9px}
+    .project a{color:var(--cyan);font-weight:700;margin-top:17px;display:inline-block}
+    .edu{border-left:2px solid var(--blue);padding:4px 0 4px 22px}
+    .edu p{color:var(--muted)}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;background:linear-gradient(110deg,#142d4d,#102237);border:1px solid #2b4d72;border-radius:20px;padding:30px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem;text-align:center}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:60px 0}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}section{padding:58px 0}.profile{max-width:430px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="logo" href="#home">ANANT<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">B.Tech CSE · Artificial Intelligence & Machine Learning</div>
+      <h1>Hi, I'm <span>Anant Jain.</span></h1>
+      <p class="lead">A technology student interested in software development, artificial intelligence, and building practical solutions through code.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my work</a>
+        <a class="btn secondary" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <aside class="profile">
+      <div class="avatar">AJ</div>
+      <h2>Anant Jain</h2>
+      <p>Computer Science Engineering<br/>AI & ML</p>
+      <div class="mini"><span>University</span><strong>Manav Rachna</strong></div>
+      <div class="mini"><span>Focus</span><strong>AI · Software</strong></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-tag">A little about me</div><h2 class="section-title">About Me</h2>
+    <p class="about">I am pursuing B.Tech in Computer Science Engineering with a specialization in Artificial Intelligence and Machine Learning at Manav Rachna International Institute of Research and Studies. I enjoy learning programming concepts, exploring AI tools, and developing projects that connect technology with real-world needs. I am continuously working to strengthen my problem-solving and development skills.</p>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-tag">What I work with</div><h2 class="section-title">Technical Skills</h2>
+    <div class="chips">
+      <span class="chip">Python</span><span class="chip">Go</span><span class="chip">Algorithms</span>
+      <span class="chip">AI / ML</span><span class="chip">Azure OpenAI</span>
+      <span class="chip">Azure AI Search</span><span class="chip">Streamlit</span>
+      <span class="chip">PyMuPDF</span>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-tag">Selected work</div><h2 class="section-title">Projects</h2>
+    <div class="grid">
+      <article class="card project"><div class="label">AI · Azure</div><h3>AI Summarizer</h3><p>A web-based AI summarization project using Azure AI services to help process documents and produce concise summaries.</p><a href="https://azure-ai-summarizer.onrender.com" target="_blank" rel="noopener noreferrer">View live project ↗</a></article>
+      <article class="card project"><div class="label">AI · Information retrieval</div><h3>CampusGPT</h3><p>A document question-answering project using Python, PDF text extraction, Azure AI Search, embeddings, Azure OpenAI, and a Streamlit interface.</p><span style="color:var(--muted);font-size:.88rem;margin-top:17px">Add repository link when available</span></article>
+      <article class="card project"><div class="label">Embedded systems</div><h3>Vibration Detection System</h3><p>A sensor-based project exploring vibration detection with the SW-402 vibration sensor and code to read sensor input.</p><span style="color:var(--muted);font-size:.88rem;margin-top:17px">Add repository link when available</span></article>
+    </div>
+    <p style="color:var(--muted);margin-top:18px;font-size:.9rem">Only add repository links for code you are comfortable sharing publicly.</p>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-tag">Academic background</div><h2 class="section-title">Education</h2>
+    <div class="edu"><h3>B.Tech — Computer Science Engineering (AI & ML)</h3><p>Manav Rachna International Institute of Research and Studies</p><p>Specialization: Artificial Intelligence & Machine Learning</p></div>
+    <div class="card" style="margin-top:22px"><h3>Certifications & Learning</h3><p>Foundations of Algorithmic Thinking with Python · Advanced Go Programming: Data Structures, Code Architecture, and Testing</p></div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-tag">Let's connect</div><h2 class="section-title">Contact</h2>
+    <div class="contact-box"><div><h3>Have an opportunity or project in mind?</h3><p style="color:var(--muted)">I’d be glad to connect and learn more.</p></div>
+      <div class="actions" style="margin:0"><a class="btn primary" href="mailto:anantjain1243@gmail.com">Email me</a><a class="btn secondary" href="https://github.com/AnantJain787" target="_blank" rel="noopener">GitHub</a><a class="btn secondary" href="https://www.linkedin.com/in/anant-jain-404b86350" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+  </div></section>
+</main>
+<footer>© <span id="year"></span> Anant Jain · Built with HTML & CSS</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
